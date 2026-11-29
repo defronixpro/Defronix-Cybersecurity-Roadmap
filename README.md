@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty_writeup-5)
 - [IIS Penetration Testing: The Full Checklist That Still Finds Bugs](https://medium.com/@cybersecplayground/iis-penetration-testing-the-full-checklist-that-still-finds-bugs-909e06067e72?source=rss------bug_bounty_writeup-5)
 - [P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5)
 - [One Parameter, One Request: How I Bypassed Access Controls and Unlocked a Restricted AI Feature](https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss------bug_bounty_writeup-5)
@@ -980,7 +981,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [P4 Information Disclosure Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-information-disclosure-through-http-response-headers-7e58940d07ac?source=rss------bug_bounty_writeup-5)
 - [Breach US Government site by only changing “false” to “true” state?](https://mxyuyu.medium.com/breach-us-government-site-by-only-changing-false-to-true-state-67d2662ab2a5?source=rss------bug_bounty_writeup-5)
 - [Base64-encoded Reflected XSS in Indeed’s Email Marketing | Bug Bounty WriteUp](https://medium.com/@zwet2022/base64-encoded-reflected-xss-in-indeeds-email-marketing-bug-bounty-writeup-f7718294636f?source=rss------bug_bounty_writeup-5)
-- [SVG Injection: When a Profile Picture Upload Becomes a JavaScript Execution Vector](https://medium.com/@deepanshuladwal29/svg-injection-when-a-profile-picture-upload-becomes-a-javascript-execution-vector-712a54d48a24?source=rss------bug_bounty_writeup-5)
 - [Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant &lpar;Part 4&rpar;](https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4)
 - [Review of the CompTIA SecAI+ Exam](https://infosecwriteups.com/comptia-secai-review-acc5bff2b890?source=rss----7b722bfd1b8d---4)
 - [The Devil Went Down to Georgia: How I Made $60k Hacking the DHS](https://infosecwriteups.com/the-devil-went-down-to-georgia-how-i-made-60k-hacking-the-dhs-5401fe833c58?source=rss----7b722bfd1b8d---4)
