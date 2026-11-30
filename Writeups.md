@@ -1,6 +1,7 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…](https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty_writeup-5)
 - [Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty_writeup-5)
 - [IIS Penetration Testing: The Full Checklist That Still Finds Bugs](https://medium.com/@cybersecplayground/iis-penetration-testing-the-full-checklist-that-still-finds-bugs-909e06067e72?source=rss------bug_bounty_writeup-5)
 - [P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5)
@@ -10,7 +11,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [Time-Based Business Logic Bypass via API](https://scriptjacker.medium.com/time-based-business-logic-bypass-via-api-04bb08fed6aa?source=rss------bug_bounty_writeup-5)
 - [P4 Information Disclosure Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-information-disclosure-through-http-response-headers-7e58940d07ac?source=rss------bug_bounty_writeup-5)
 - [Breach US Government site by only changing “false” to “true” state?](https://mxyuyu.medium.com/breach-us-government-site-by-only-changing-false-to-true-state-67d2662ab2a5?source=rss------bug_bounty_writeup-5)
-- [Base64-encoded Reflected XSS in Indeed’s Email Marketing | Bug Bounty WriteUp](https://medium.com/@zwet2022/base64-encoded-reflected-xss-in-indeeds-email-marketing-bug-bounty-writeup-f7718294636f?source=rss------bug_bounty_writeup-5)
 - [Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant &lpar;Part 4&rpar;](https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4)
 - [Review of the CompTIA SecAI+ Exam](https://infosecwriteups.com/comptia-secai-review-acc5bff2b890?source=rss----7b722bfd1b8d---4)
 - [The Devil Went Down to Georgia: How I Made $60k Hacking the DHS](https://infosecwriteups.com/the-devil-went-down-to-georgia-how-i-made-60k-hacking-the-dhs-5401fe833c58?source=rss----7b722bfd1b8d---4)
