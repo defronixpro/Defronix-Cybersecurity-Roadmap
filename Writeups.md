@@ -1,6 +1,11 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty_writeup-5)
+- [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5)
+- [Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp](https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty_writeup-5)
+- [My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty_writeup-5)
+- [The Single Field That Broke Half the World’s JWT Libraries](https://medium.com/@l4zz3rj0d/the-single-field-that-broke-half-the-worlds-jwt-libraries-93cf99e2e449?source=rss------bug_bounty_writeup-5)
 - [TryHackMe — Lian_Yu: From a Hidden Ticket to Root on the Island](https://infosecwriteups.com/tryhackme-lian-yu-from-a-hidden-ticket-to-root-on-the-island-68221d05b751?source=rss----7b722bfd1b8d---4)
 - [I Passed the Retake- The Other Side of 3%](https://infosecwriteups.com/i-passed-the-retake-the-other-side-of-3-f30402272b6d?source=rss----7b722bfd1b8d---4)
 - [One Parameter, One Request: How I Bypassed Access Controls and Unlocked a Restricted AI Feature](https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss----7b722bfd1b8d---4)
@@ -15,11 +20,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [IIS Penetration Testing: The Full Checklist That Still Finds Bugs](https://medium.com/@cybersecplayground/iis-penetration-testing-the-full-checklist-that-still-finds-bugs-909e06067e72?source=rss------bug_bounty_writeup-5)
 - [P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5)
 - [One Parameter, One Request: How I Bypassed Access Controls and Unlocked a Restricted AI Feature](https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss------bug_bounty_writeup-5)
-- [Day 06 — Bug Bounty: Exploring OWASP Top 10](https://iamrudhh.medium.com/day-06-bug-bounty-exploring-owasp-top-10-d425ffe1eaac?source=rss------bug_bounty_writeup-5)
-- [Race Condition Leading to Bypass of Free Plan Limits](https://medium.com/@mo.muwafak2001/race-condition-leading-to-bypass-of-free-plan-limits-5e4d70f41684?source=rss------bug_bounty_writeup-5)
-- [Time-Based Business Logic Bypass via API](https://scriptjacker.medium.com/time-based-business-logic-bypass-via-api-04bb08fed6aa?source=rss------bug_bounty_writeup-5)
-- [P4 Information Disclosure Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-information-disclosure-through-http-response-headers-7e58940d07ac?source=rss------bug_bounty_writeup-5)
-- [Breach US Government site by only changing “false” to “true” state?](https://mxyuyu.medium.com/breach-us-government-site-by-only-changing-false-to-true-state-67d2662ab2a5?source=rss------bug_bounty_writeup-5)
 - [Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant &lpar;Part 4&rpar;](https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
