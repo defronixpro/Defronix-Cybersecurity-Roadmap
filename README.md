@@ -971,6 +971,9 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P3 Missing Rate Limiting on Authentication-Related API Endpoints](https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5)
+- [Setting up WordPress locally for practice on Kali Linux](https://medium.com/@albertstive1010/setting-up-wordpress-locally-for-practice-on-kali-linux-5a00c684516c?source=rss------bug_bounty_writeup-5)
+- [How I Got Burp Suite Professional for FREE Through HackerOne — You Can Get It Too!](https://medium.com/@swarooppatil3125/how-i-got-burp-suite-professional-for-free-through-hackerone-you-can-get-it-too-8553ebca8475?source=rss------bug_bounty_writeup-5)
 - [P3 Sensitive Information Disclosure Through Verbose API Error Messages](https://medium.com/@akashmotkar001/p3-sensitive-information-disclosure-through-verbose-api-error-messages-20235c62d8fb?source=rss------bug_bounty_writeup-5)
 - [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty_writeup-5)
 - [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5)
@@ -987,9 +990,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [AD Genesis: Automating Active Directory Provisioning and Workstation Administration with PowerShell](https://infosecwriteups.com/ad-genesis-automating-active-directory-provisioning-and-workstation-administration-with-powershell-dc31e5d3bb9b?source=rss----7b722bfd1b8d---4)
 - [Ghost SIM attack: cloning a SIM without the secret key](https://infosecwriteups.com/ghost-sim-attack-cloning-a-sim-without-the-secret-key-52a04651f8ae?source=rss----7b722bfd1b8d---4)
 - [How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…](https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty_writeup-5)
-- [Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty_writeup-5)
-- [IIS Penetration Testing: The Full Checklist That Still Finds Bugs](https://medium.com/@cybersecplayground/iis-penetration-testing-the-full-checklist-that-still-finds-bugs-909e06067e72?source=rss------bug_bounty_writeup-5)
-- [P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5)
 - [Exploiting Unauthorized Tool Invocation in the MegaCorp Office Assistant &lpar;Part 4&rpar;](https://infosecwriteups.com/inside-agentic-ai-exploiting-unauthorized-tool-invocation-in-the-megacorp-office-assistant-08b1f39a7582?source=rss----7b722bfd1b8d---4)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
