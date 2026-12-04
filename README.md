@@ -971,6 +971,8 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty_writeup-5)
+- [How Three Unsigned Integers Let Me Read Employee Data on a Multinational’s Advocacy Platform](https://medium.com/@priyanshbhadoria5/how-three-unsigned-integers-let-me-read-employee-data-on-a-multinationals-advocacy-platform-deb6238b0938?source=rss------bug_bounty_writeup-5)
 - [The QR code that lied to everyone](https://medium.com/@collegegamerff/the-qr-code-that-lied-to-everyone-54d7a93cf9a3?source=rss------bug_bounty_writeup-5)
 - [Bug Hunting #1: Coffee Shop App](https://infosecwriteups.com/bug-hunting-1-f9721f0ca753?source=rss----7b722bfd1b8d---4)
 - [Apple HOF &lpar;July 2026&rpar;: A Logic Flaw in iCloud Family Sharing](https://infosecwriteups.com/apple-hof-july-2026-a-logic-flaw-in-icloud-family-sharing-b2400549fe2c?source=rss----7b722bfd1b8d---4)
@@ -988,8 +990,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty_writeup-5)
 - [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5)
 - [Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp](https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty_writeup-5)
-- [My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty_writeup-5)
-- [The Single Field That Broke Half the World’s JWT Libraries](https://medium.com/@l4zz3rj0d/the-single-field-that-broke-half-the-worlds-jwt-libraries-93cf99e2e449?source=rss------bug_bounty_writeup-5)
 - [TryHackMe — Lian_Yu: From a Hidden Ticket to Root on the Island](https://infosecwriteups.com/tryhackme-lian-yu-from-a-hidden-ticket-to-root-on-the-island-68221d05b751?source=rss----7b722bfd1b8d---4)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
