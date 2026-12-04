@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How a Security Feature Became the Exfiltration Channel in GitHub Copilot](https://medium.com/@l4zz3rj0d/how-a-security-feature-became-the-exfiltration-channel-in-github-copilot-cfdfdbf1e378?source=rss------bug_bounty_writeup-5)
 - [Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty_writeup-5)
 - [How Three Unsigned Integers Let Me Read Employee Data on a Multinational’s Advocacy Platform](https://medium.com/@priyanshbhadoria5/how-three-unsigned-integers-let-me-read-employee-data-on-a-multinationals-advocacy-platform-deb6238b0938?source=rss------bug_bounty_writeup-5)
 - [The QR code that lied to everyone](https://medium.com/@collegegamerff/the-qr-code-that-lied-to-everyone-54d7a93cf9a3?source=rss------bug_bounty_writeup-5)
@@ -989,7 +990,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [P3 Sensitive Information Disclosure Through Verbose API Error Messages](https://medium.com/@akashmotkar001/p3-sensitive-information-disclosure-through-verbose-api-error-messages-20235c62d8fb?source=rss------bug_bounty_writeup-5)
 - [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty_writeup-5)
 - [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5)
-- [Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp](https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty_writeup-5)
 - [TryHackMe — Lian_Yu: From a Hidden Ticket to Root on the Island](https://infosecwriteups.com/tryhackme-lian-yu-from-a-hidden-ticket-to-root-on-the-island-68221d05b751?source=rss----7b722bfd1b8d---4)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
