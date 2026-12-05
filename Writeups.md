@@ -1,6 +1,10 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
+- [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss------bug_bounty_writeup-5)
+- [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
+- [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
 - [How a Security Feature Became the Exfiltration Channel in GitHub Copilot](https://medium.com/@l4zz3rj0d/how-a-security-feature-became-the-exfiltration-channel-in-github-copilot-cfdfdbf1e378?source=rss------bug_bounty_writeup-5)
 - [Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty_writeup-5)
 - [How Three Unsigned Integers Let Me Read Employee Data on a Multinational’s Advocacy Platform](https://medium.com/@priyanshbhadoria5/how-three-unsigned-integers-let-me-read-employee-data-on-a-multinationals-advocacy-platform-deb6238b0938?source=rss------bug_bounty_writeup-5)
@@ -12,15 +16,11 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [Web Shell Upload via Content-Type Restriction Bypass: When One Header Changes Everything](https://infosecwriteups.com/web-shell-upload-via-content-type-restriction-bypass-when-one-header-changes-everything-0f55dcd02013?source=rss----7b722bfd1b8d---4)
 - [Web Shell Upload via Path Traversal: Turning a Safe Upload into Remote Code Execution](https://infosecwriteups.com/web-shell-upload-via-path-traversal-turning-a-safe-upload-into-remote-code-execution-7ee64843f384?source=rss----7b722bfd1b8d---4)
 - [Tally Ira’s :- Hardcoded Production Secrets](https://infosecwriteups.com/tally-iras-hardcoded-production-secrets-a64721f81c81?source=rss----7b722bfd1b8d---4)
-- [TryHackMe — Anonymous: A Writable Cron Script and a SUID env to Root](https://infosecwriteups.com/tryhackme-anonymous-a-writable-cron-script-and-a-suid-env-to-root-ed2ddbb29988?source=rss----7b722bfd1b8d---4)
-- [TryHackMe — Kiba: From a Forgotten Dashboard to Root](https://infosecwriteups.com/tryhackme-kiba-from-a-forgotten-dashboard-to-root-97014bcb7802?source=rss----7b722bfd1b8d---4)
 - [P3 Missing Rate Limiting on Authentication-Related API Endpoints](https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5)
 - [Setting up WordPress locally for practice on Kali Linux](https://medium.com/@albertstive1010/setting-up-wordpress-locally-for-practice-on-kali-linux-5a00c684516c?source=rss------bug_bounty_writeup-5)
 - [How I Got Burp Suite Professional for FREE Through HackerOne — You Can Get It Too!](https://medium.com/@swarooppatil3125/how-i-got-burp-suite-professional-for-free-through-hackerone-you-can-get-it-too-8553ebca8475?source=rss------bug_bounty_writeup-5)
 - [P3 Sensitive Information Disclosure Through Verbose API Error Messages](https://medium.com/@akashmotkar001/p3-sensitive-information-disclosure-through-verbose-api-error-messages-20235c62d8fb?source=rss------bug_bounty_writeup-5)
 - [How I Found a Bug Worth ₹56,000 in Less Than 20 Minutes](https://medium.com/@Osiris72/how-i-found-a-bug-worth-56-000-in-less-than-20-minutes-c54a19d3eb82?source=rss------bug_bounty_writeup-5)
-- [How a Dotted Key Led to Privilege Escalation](https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5)
-- [TryHackMe — Lian_Yu: From a Hidden Ticket to Root on the Island](https://infosecwriteups.com/tryhackme-lian-yu-from-a-hidden-ticket-to-root-on-the-island-68221d05b751?source=rss----7b722bfd1b8d---4)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
