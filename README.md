@@ -971,6 +971,8 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program](https://medium.com/@sebasvargas2/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss------bug_bounty_writeup-5)
+- [Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator](https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty_writeup-5)
 - [P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information &lpar;IDOR&rpar;](https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty_writeup-5)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss------bug_bounty_writeup-5)
@@ -989,8 +991,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [Tally Ira’s :- Hardcoded Production Secrets](https://infosecwriteups.com/tally-iras-hardcoded-production-secrets-a64721f81c81?source=rss----7b722bfd1b8d---4)
 - [P3 Missing Rate Limiting on Authentication-Related API Endpoints](https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5)
 - [Setting up WordPress locally for practice on Kali Linux](https://medium.com/@albertstive1010/setting-up-wordpress-locally-for-practice-on-kali-linux-5a00c684516c?source=rss------bug_bounty_writeup-5)
-- [How I Got Burp Suite Professional for FREE Through HackerOne — You Can Get It Too!](https://medium.com/@swarooppatil3125/how-i-got-burp-suite-professional-for-free-through-hackerone-you-can-get-it-too-8553ebca8475?source=rss------bug_bounty_writeup-5)
-- [P3 Sensitive Information Disclosure Through Verbose API Error Messages](https://medium.com/@akashmotkar001/p3-sensitive-information-disclosure-through-verbose-api-error-messages-20235c62d8fb?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
