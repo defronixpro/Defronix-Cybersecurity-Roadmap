@@ -1,6 +1,8 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [Where Automated Scanners Fear to Tread &lpar;And Why That’s Where the Bugs Are&rpar;](https://megabyte0101.medium.com/where-automated-scanners-fear-to-tread-and-why-thats-where-the-bugs-are-3850eb991990?source=rss------bug_bounty_writeup-5)
+- [Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding](https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty_writeup-5)
 - [CORS Misconfiguration: When “Allow Everyone” Becomes a Data Leak](https://medium.com/@chandrukumar0591/cors-misconfiguration-when-allow-everyone-becomes-a-data-leak-aa3a587e4ace?source=rss------bug_bounty_writeup-5)
 - [Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.](https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46?source=rss------bug_bounty_writeup-5)
 - [Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty_writeup-5)
@@ -12,8 +14,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss------bug_bounty_writeup-5)
 - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
-- [How a Security Feature Became the Exfiltration Channel in GitHub Copilot](https://medium.com/@l4zz3rj0d/how-a-security-feature-became-the-exfiltration-channel-in-github-copilot-cfdfdbf1e378?source=rss------bug_bounty_writeup-5)
-- [Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty_writeup-5)
 - [Bug Hunting #1: Coffee Shop App](https://infosecwriteups.com/bug-hunting-1-f9721f0ca753?source=rss----7b722bfd1b8d---4)
 - [Apple HOF &lpar;July 2026&rpar;: A Logic Flaw in iCloud Family Sharing](https://infosecwriteups.com/apple-hof-july-2026-a-logic-flaw-in-icloud-family-sharing-b2400549fe2c?source=rss----7b722bfd1b8d---4)
 - [Testing PHP2Shell in Local PHP Lab](https://infosecwriteups.com/testing-php2shell-in-local-php-lab-15496b51972a?source=rss----7b722bfd1b8d---4)
