@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [CORS Misconfiguration: When “Allow Everyone” Becomes a Data Leak](https://medium.com/@chandrukumar0591/cors-misconfiguration-when-allow-everyone-becomes-a-data-leak-aa3a587e4ace?source=rss------bug_bounty_writeup-5)
 - [Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.](https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46?source=rss------bug_bounty_writeup-5)
 - [Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty_writeup-5)
 - [IDOR: When Changing One Number Shows You Someone Else’s Data](https://medium.com/@chandrukumar0591/idor-when-changing-one-number-shows-you-someone-elses-data-bd1c31beb256?source=rss------bug_bounty_writeup-5)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
 - [How a Security Feature Became the Exfiltration Channel in GitHub Copilot](https://medium.com/@l4zz3rj0d/how-a-security-feature-became-the-exfiltration-channel-in-github-copilot-cfdfdbf1e378?source=rss------bug_bounty_writeup-5)
 - [Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty_writeup-5)
-- [How Three Unsigned Integers Let Me Read Employee Data on a Multinational’s Advocacy Platform](https://medium.com/@priyanshbhadoria5/how-three-unsigned-integers-let-me-read-employee-data-on-a-multinationals-advocacy-platform-deb6238b0938?source=rss------bug_bounty_writeup-5)
 - [Bug Hunting #1: Coffee Shop App](https://infosecwriteups.com/bug-hunting-1-f9721f0ca753?source=rss----7b722bfd1b8d---4)
 - [Apple HOF &lpar;July 2026&rpar;: A Logic Flaw in iCloud Family Sharing](https://infosecwriteups.com/apple-hof-july-2026-a-logic-flaw-in-icloud-family-sharing-b2400549fe2c?source=rss----7b722bfd1b8d---4)
 - [Testing PHP2Shell in Local PHP Lab](https://infosecwriteups.com/testing-php2shell-in-local-php-lab-15496b51972a?source=rss----7b722bfd1b8d---4)
