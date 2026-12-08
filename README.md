@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P4 Disclosure of Application Technology Stack Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-disclosure-of-application-technology-stack-through-http-response-headers-ce734b48653c?source=rss------bug_bounty_writeup-5)
 - [Where Automated Scanners Fear to Tread &lpar;And Why That’s Where the Bugs Are&rpar;](https://megabyte0101.medium.com/where-automated-scanners-fear-to-tread-and-why-thats-where-the-bugs-are-3850eb991990?source=rss------bug_bounty_writeup-5)
 - [Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding](https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty_writeup-5)
 - [CORS Misconfiguration: When “Allow Everyone” Becomes a Data Leak](https://medium.com/@chandrukumar0591/cors-misconfiguration-when-allow-everyone-becomes-a-data-leak-aa3a587e4ace?source=rss------bug_bounty_writeup-5)
@@ -981,7 +982,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator](https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty_writeup-5)
 - [P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information &lpar;IDOR&rpar;](https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty_writeup-5)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
-- [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss------bug_bounty_writeup-5)
 - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
 - [Bug Hunting #1: Coffee Shop App](https://infosecwriteups.com/bug-hunting-1-f9721f0ca753?source=rss----7b722bfd1b8d---4)
