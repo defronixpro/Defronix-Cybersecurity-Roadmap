@@ -971,16 +971,16 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How I Found My First Paid Bug &lpar;$250 IDOR&rpar;: A Lesson in Persistence](https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty_writeup-5)
+- [A $400 Bounty For 50,000 Passports, And What It Teaches Hunters](https://kd-200.medium.com/a-400-bounty-for-50-000-passports-and-what-it-teaches-hunters-feb57d9bd704?source=rss------bug_bounty_writeup-5)
+- [Response Manipulation Leading to 2FA Bypass | Bug Bounty WriteUp](https://medium.com/@zwet2022/response-manipulation-leading-to-2fa-bypass-bug-bounty-writeup-d802dbf0dd32?source=rss------bug_bounty_writeup-5)
+- [From Zero Data Access to Dataverse God: Why the Power Apps “Environment Maker” Token Stealing Issue…](https://medium.com/@saravanacybersec/from-zero-data-access-to-dataverse-god-why-the-power-apps-environment-maker-token-stealing-issue-48b2088ded0a?source=rss------bug_bounty_writeup-5)
+- [Attacking AI &amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…](https://medium.com/@sebasvargas2/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss------bug_bounty_writeup-5)
+- [P2Unauthenticated Access to Sensitive Files Through Insecure Direct File Access](https://medium.com/@akashmotkar001/p2unauthenticated-access-to-sensitive-files-through-insecure-direct-file-access-15a6a9bbc3be?source=rss------bug_bounty_writeup-5)
 - [BYPASS FILE-TYPE RESTRICTION USING THE API.](https://osintteam.blog/bypass-file-type-restriction-using-the-api-3ca12c2b10cb?source=rss------bug_bounty_writeup-5)
 - [When 207 Million Individually Authorized Requests Add Up to a Privacy Disaster](https://medium.com/@l4zz3rj0d/when-207-million-individually-authorized-requests-add-up-to-a-privacy-disaster-9f0ed1c65f13?source=rss------bug_bounty_writeup-5)
 - [Why I Started Building My Own AI for Bug Bounty Hunting](https://medium.com/@mansigolecha84_17480/why-i-started-building-my-own-ai-for-bug-bounty-hunting-b1e2f169c33a?source=rss------bug_bounty_writeup-5)
 - [P4 Disclosure of Application Technology Stack Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-disclosure-of-application-technology-stack-through-http-response-headers-ce734b48653c?source=rss------bug_bounty_writeup-5)
-- [Where Automated Scanners Fear to Tread &lpar;And Why That’s Where the Bugs Are&rpar;](https://megabyte0101.medium.com/where-automated-scanners-fear-to-tread-and-why-thats-where-the-bugs-are-3850eb991990?source=rss------bug_bounty_writeup-5)
-- [Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding](https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty_writeup-5)
-- [CORS Misconfiguration: When “Allow Everyone” Becomes a Data Leak](https://medium.com/@chandrukumar0591/cors-misconfiguration-when-allow-everyone-becomes-a-data-leak-aa3a587e4ace?source=rss------bug_bounty_writeup-5)
-- [Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.](https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46?source=rss------bug_bounty_writeup-5)
-- [Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty_writeup-5)
-- [IDOR: When Changing One Number Shows You Someone Else’s Data](https://medium.com/@chandrukumar0591/idor-when-changing-one-number-shows-you-someone-elses-data-bd1c31beb256?source=rss------bug_bounty_writeup-5)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
 - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
