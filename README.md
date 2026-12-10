@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [BYPASS FILE-TYPE RESTRICTION USING THE API.](https://osintteam.blog/bypass-file-type-restriction-using-the-api-3ca12c2b10cb?source=rss------bug_bounty_writeup-5)
 - [When 207 Million Individually Authorized Requests Add Up to a Privacy Disaster](https://medium.com/@l4zz3rj0d/when-207-million-individually-authorized-requests-add-up-to-a-privacy-disaster-9f0ed1c65f13?source=rss------bug_bounty_writeup-5)
 - [Why I Started Building My Own AI for Bug Bounty Hunting](https://medium.com/@mansigolecha84_17480/why-i-started-building-my-own-ai-for-bug-bounty-hunting-b1e2f169c33a?source=rss------bug_bounty_writeup-5)
 - [P4 Disclosure of Application Technology Stack Through HTTP Response Headers](https://medium.com/@akashmotkar001/p4-disclosure-of-application-technology-stack-through-http-response-headers-ce734b48653c?source=rss------bug_bounty_writeup-5)
@@ -980,7 +981,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.](https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46?source=rss------bug_bounty_writeup-5)
 - [Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty_writeup-5)
 - [IDOR: When Changing One Number Shows You Someone Else’s Data](https://medium.com/@chandrukumar0591/idor-when-changing-one-number-shows-you-someone-elses-data-bd1c31beb256?source=rss------bug_bounty_writeup-5)
-- [How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program](https://medium.com/@sebasvargas2/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss------bug_bounty_writeup-5)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
 - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
