@@ -971,6 +971,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty](https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5?source=rss------bug_bounty_writeup-5)
 - [2FA Bypass Techniques: How Attackers Break Multi-Factor Authentication](https://medium.com/@gauravjha68535/2fa-bypass-techniques-how-attackers-break-multi-factor-authentication-2a1bd27e85cd?source=rss------bug_bounty_writeup-5)
 - [When Authorization Lives in the Wrong Place — An Access Control Case Study](https://medium.com/@hunterx0258/when-authorization-lives-in-the-wrong-place-an-access-control-case-study-8afd83ce5c6e?source=rss------bug_bounty_writeup-5)
 - [How I exploited a missing server check exposing every answer on a competitive Pokémon assistant…](https://medium.com/@zackchurch2/how-a-missing-server-check-exposed-every-answer-on-a-competitive-pok%C3%A9mon-assistant-wisp-coach-60ee95117126?source=rss------bug_bounty_writeup-5)
@@ -980,7 +981,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [How I Found My First Paid Bug &lpar;$250 IDOR&rpar;: A Lesson in Persistence](https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty_writeup-5)
 - [A $400 Bounty For 50,000 Passports, And What It Teaches Hunters](https://kd-200.medium.com/a-400-bounty-for-50-000-passports-and-what-it-teaches-hunters-feb57d9bd704?source=rss------bug_bounty_writeup-5)
 - [Response Manipulation Leading to 2FA Bypass | Bug Bounty WriteUp](https://medium.com/@zwet2022/response-manipulation-leading-to-2fa-bypass-bug-bounty-writeup-d802dbf0dd32?source=rss------bug_bounty_writeup-5)
-- [From Zero Data Access to Dataverse God: Why the Power Apps “Environment Maker” Token Stealing Issue…](https://medium.com/@saravanacybersec/from-zero-data-access-to-dataverse-god-why-the-power-apps-environment-maker-token-stealing-issue-48b2088ded0a?source=rss------bug_bounty_writeup-5)
 - [How a forged JWT turned an admin API into a root SQL console.](https://infosecwriteups.com/how-a-forged-jwt-turned-an-admin-api-into-a-root-sql-console-19ea53e1f115?source=rss----7b722bfd1b8d---4)
 - [Exploiting a File Upload Race Condition to Execute a Web Shell](https://infosecwriteups.com/exploiting-a-file-upload-race-condition-to-execute-a-web-shell-7390ed49c10d?source=rss----7b722bfd1b8d---4)
 - [OTP Bypass Techniques Every Bug Hunter Should Know](https://infosecwriteups.com/the-ultimate-guide-to-otp-bypass-techniques-testing-methods-8d9dc19d06f9?source=rss----7b722bfd1b8d---4)
