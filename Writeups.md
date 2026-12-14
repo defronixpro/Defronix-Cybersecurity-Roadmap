@@ -1,6 +1,8 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [Potential 2FA / OTP Verification Bypass Through Incomplete Account Registration](https://medium.com/@apop69166/potential-2fa-otp-verification-bypass-through-incomplete-account-registration-cb34314e78df?source=rss------bug_bounty_writeup-5)
+- [P2 Password Reset Token Disclosure Through HTTP Referrer Header](https://medium.com/@akashmotkar001/p2-password-reset-token-disclosure-through-http-referrer-header-f5caca7cbb45?source=rss------bug_bounty_writeup-5)
 - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
 - [1.5 Million Government-Issued IDs, Exposed in Public Files](https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4)
 - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
@@ -19,8 +21,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification](https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca?source=rss------bug_bounty_writeup-5)
 - [How a CV Upload Let Me Read Files From the Server &lpar;Unauthenticated XXE&rpar;](https://medium.com/@abdulluuuu/how-a-cv-upload-let-me-read-files-from-the-server-unauthenticated-xxe-5329a15695da?source=rss------bug_bounty_writeup-5)
 - [How I Found an Open Redirect in a Public Signup Form](https://medium.com/@nhlimon37/how-i-found-an-open-redirect-in-a-public-signup-form-8711c98254dd?source=rss------bug_bounty_writeup-5)
-- [How I Found My First Paid Bug &lpar;$250 IDOR&rpar;: A Lesson in Persistence](https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty_writeup-5)
-- [A $400 Bounty For 50,000 Passports, And What It Teaches Hunters](https://kd-200.medium.com/a-400-bounty-for-50-000-passports-and-what-it-teaches-hunters-feb57d9bd704?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
