@@ -971,6 +971,9 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How I Found a $500 Android Vulnerability Through Deep-Link Exploitation](https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5)
+- [From P4 to P1 — Day 26: Insecure Deserialization in Bug Bounty Hunting](https://medium.com/@cyb3rD1vvya/from-p4-to-p1-day-26-insecure-deserialization-in-bug-bounty-hunting-48c0846054eb?source=rss------bug_bounty_writeup-5)
+- [One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding](https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5)
 - [Potential 2FA / OTP Verification Bypass Through Incomplete Account Registration](https://medium.com/@apop69166/potential-2fa-otp-verification-bypass-through-incomplete-account-registration-cb34314e78df?source=rss------bug_bounty_writeup-5)
 - [P2 Password Reset Token Disclosure Through HTTP Referrer Header](https://medium.com/@akashmotkar001/p2-password-reset-token-disclosure-through-http-referrer-header-f5caca7cbb45?source=rss------bug_bounty_writeup-5)
 - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
@@ -988,9 +991,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [2FA Bypass Techniques: How Attackers Break Multi-Factor Authentication](https://medium.com/@gauravjha68535/2fa-bypass-techniques-how-attackers-break-multi-factor-authentication-2a1bd27e85cd?source=rss------bug_bounty_writeup-5)
 - [When Authorization Lives in the Wrong Place — An Access Control Case Study](https://medium.com/@hunterx0258/when-authorization-lives-in-the-wrong-place-an-access-control-case-study-8afd83ce5c6e?source=rss------bug_bounty_writeup-5)
 - [How I exploited a missing server check exposing every answer on a competitive Pokémon assistant…](https://medium.com/@zackchurch2/how-a-missing-server-check-exposed-every-answer-on-a-competitive-pok%C3%A9mon-assistant-wisp-coach-60ee95117126?source=rss------bug_bounty_writeup-5)
-- [How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification](https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca?source=rss------bug_bounty_writeup-5)
-- [How a CV Upload Let Me Read Files From the Server &lpar;Unauthenticated XXE&rpar;](https://medium.com/@abdulluuuu/how-a-cv-upload-let-me-read-files-from-the-server-unauthenticated-xxe-5329a15695da?source=rss------bug_bounty_writeup-5)
-- [How I Found an Open Redirect in a Public Signup Form](https://medium.com/@nhlimon37/how-i-found-an-open-redirect-in-a-public-signup-form-8711c98254dd?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
