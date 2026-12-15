@@ -376,13 +376,6 @@ Optional, but If you aspire to become a proficient hacker with a deeper understa
 
 <table>
 <tr>
-<td><a href="https://www.youtube.com/watch?v=2rywZielL3I"><img width="140px" src="http://img.youtube.com/vi/2rywZielL3I/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=2rywZielL3I">What is Metasploit - Everything in Detail [ Hindi ]</a><br/>Dec 16, 2023</td>
-</tr>
-</table>
-
-<table>
-<tr>
 <td><a href="https://www.youtube.com/watch?v=BfkGXoI4P_U"><img width="140px" src="http://img.youtube.com/vi/BfkGXoI4P_U/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=BfkGXoI4P_U">What is Address Resolution Protocol - Everything in Detail [ Hindi ]</a><br/>Dec 13, 2023</td>
 </tr>
