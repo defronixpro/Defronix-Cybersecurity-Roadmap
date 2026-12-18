@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection](https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e?source=rss------bug_bounty_writeup-5)
 - [Abusing AWS S3 Pre-Signed URLs](https://medium.com/@sebasvargas2/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty_writeup-5)
 - [When Bug Bounty Platforms Go Down: Understanding the Impact on Security Researchers](https://medium.com/@sabbirhossensk10/when-bug-bounty-platforms-go-down-understanding-the-impact-on-security-researchers-2995d49027fc?source=rss------bug_bounty_writeup-5)
 - [How I Found a $500 Android Vulnerability Through Deep-Link Exploitation](https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
 - [How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations](https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5)
 - [How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty](https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5?source=rss------bug_bounty_writeup-5)
-- [2FA Bypass Techniques: How Attackers Break Multi-Factor Authentication](https://medium.com/@gauravjha68535/2fa-bypass-techniques-how-attackers-break-multi-factor-authentication-2a1bd27e85cd?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
