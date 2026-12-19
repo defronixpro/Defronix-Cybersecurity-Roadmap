@@ -965,7 +965,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
 - [P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection](https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e?source=rss------bug_bounty_writeup-5)
-- [Abusing AWS S3 Pre-Signed URLs](https://medium.com/@sebasvargas2/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty_writeup-5)
+- [Abusing AWS S3 Pre-Signed URLs](https://infosecwriteups.com/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty_writeup-5)
 - [When Bug Bounty Platforms Go Down: Understanding the Impact on Security Researchers](https://medium.com/@sabbirhossensk10/when-bug-bounty-platforms-go-down-understanding-the-impact-on-security-researchers-2995d49027fc?source=rss------bug_bounty_writeup-5)
 - [How I Found a $500 Android Vulnerability Through Deep-Link Exploitation](https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5)
 - [From P4 to P1 — Day 26: Insecure Deserialization in Bug Bounty Hunting](https://medium.com/@cyb3rD1vvya/from-p4-to-p1-day-26-insecure-deserialization-in-bug-bounty-hunting-48c0846054eb?source=rss------bug_bounty_writeup-5)
