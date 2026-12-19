@@ -1,6 +1,7 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [How Five US Treasury Subdomains Were Taken Over for Three Dollars Each](https://medium.com/@l4zz3rj0d/how-five-us-treasury-subdomains-were-taken-over-for-three-dollars-each-c2b977db1638?source=rss------bug_bounty_writeup-5)
 - [P2 Cross-User Sensitive Data Disclosure Through Insecure AI Chatbot Conversation Context Isolation](https://medium.com/@akashmotkar001/p2-cross-user-sensitive-data-disclosure-through-insecure-ai-chatbot-conversation-context-isolation-1bd5c5cec78a?source=rss------bug_bounty_writeup-5)
 - [P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection](https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e?source=rss------bug_bounty_writeup-5)
 - [Abusing AWS S3 Pre-Signed URLs](https://infosecwriteups.com/abusing-aws-s3-pre-signed-urls-aa13db770f96?source=rss------bug_bounty_writeup-5)
@@ -20,7 +21,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [CVE-2026–111497: How an 8-Byte Buffer Put .NET Applications at Risk](https://infosecwriteups.com/cve-2026-111497-how-an-8-byte-buffer-put-net-applications-at-risk-5176acb69312?source=rss----7b722bfd1b8d---4)
 - [PivotSmarter: Windows Network Pivoting with Chisel &lpar;HackSmarter&rpar;](https://infosecwriteups.com/pivotsmarter-windows-network-pivoting-with-chisel-hacksmarter-d9290b74c9c8?source=rss----7b722bfd1b8d---4)
 - [TryHackMe Advent of Cyber 2026 Day 12 : Last Cookie Standing](https://infosecwriteups.com/advent-of-cyber-2026-day-12-last-cookie-standing-3a995446fe65?source=rss----7b722bfd1b8d---4)
-- [How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations](https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
