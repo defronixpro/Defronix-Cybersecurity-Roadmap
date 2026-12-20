@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [Xalgorix: the AI pentester that has to prove a bug before it reports it](https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5)
 - [How Five US Treasury Subdomains Were Taken Over for Three Dollars Each](https://medium.com/@l4zz3rj0d/how-five-us-treasury-subdomains-were-taken-over-for-three-dollars-each-c2b977db1638?source=rss------bug_bounty_writeup-5)
 - [P2 Cross-User Sensitive Data Disclosure Through Insecure AI Chatbot Conversation Context Isolation](https://medium.com/@akashmotkar001/p2-cross-user-sensitive-data-disclosure-through-insecure-ai-chatbot-conversation-context-isolation-1bd5c5cec78a?source=rss------bug_bounty_writeup-5)
 - [P1 Critical Sensitive Information Disclosure Through AI Chatbot Prompt Injection](https://medium.com/@akashmotkar001/p1-critical-sensitive-information-disclosure-through-ai-chatbot-prompt-injection-83e233fdc56e?source=rss------bug_bounty_writeup-5)
@@ -973,7 +974,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [From P4 to P1 — Day 26: Insecure Deserialization in Bug Bounty Hunting](https://medium.com/@cyb3rD1vvya/from-p4-to-p1-day-26-insecure-deserialization-in-bug-bounty-hunting-48c0846054eb?source=rss------bug_bounty_writeup-5)
 - [One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding](https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5)
 - [Potential 2FA / OTP Verification Bypass Through Incomplete Account Registration](https://medium.com/@apop69166/potential-2fa-otp-verification-bypass-through-incomplete-account-registration-cb34314e78df?source=rss------bug_bounty_writeup-5)
-- [P2 Password Reset Token Disclosure Through HTTP Referrer Header](https://medium.com/@akashmotkar001/p2-password-reset-token-disclosure-through-http-referrer-header-f5caca7cbb45?source=rss------bug_bounty_writeup-5)
 - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
 - [1.5 Million Government-Issued IDs, Exposed in Public Files](https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4)
 - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
