@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication…](https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7?source=rss------bug_bounty_writeup-5)
 - [The Delete Button Was Gone. The API Still Deleted the Resource.](https://medium.com/@psaibtech/the-delete-button-was-gone-the-api-still-deleted-the-resource-d92433421331?source=rss------bug_bounty_writeup-5)
 - [Xalgorix: the AI pentester that has to prove a bug before it reports it](https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5)
 - [How Five US Treasury Subdomains Were Taken Over for Three Dollars Each](https://medium.com/@l4zz3rj0d/how-five-us-treasury-subdomains-were-taken-over-for-three-dollars-each-c2b977db1638?source=rss------bug_bounty_writeup-5)
@@ -973,7 +974,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [When Bug Bounty Platforms Go Down: Understanding the Impact on Security Researchers](https://medium.com/@sabbirhossensk10/when-bug-bounty-platforms-go-down-understanding-the-impact-on-security-researchers-2995d49027fc?source=rss------bug_bounty_writeup-5)
 - [How I Found a $500 Android Vulnerability Through Deep-Link Exploitation](https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5)
 - [From P4 to P1 — Day 26: Insecure Deserialization in Bug Bounty Hunting](https://medium.com/@cyb3rD1vvya/from-p4-to-p1-day-26-insecure-deserialization-in-bug-bounty-hunting-48c0846054eb?source=rss------bug_bounty_writeup-5)
-- [One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding](https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5)
 - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
 - [1.5 Million Government-Issued IDs, Exposed in Public Files](https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4)
 - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
@@ -988,17 +988,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
 - [How to backup and restore the Windows Registry](https://www.bleepingcomputer.com/tutorials/how-to-backup-and-restore-the-windows-registry/)
-- [How To Fix Error: Externally-Managed-Environment In Python &lpar;Kali Linux&rpar;](https://technicalnavigator.in/how-to-fix-error-externally-managed-environment-in-python-kali-linux/)
-- [Understanding Systemctl Command in Linux &lpar;Practical&rpar;](https://technicalnavigator.in/understanding-systemctl-command-in-linux-practical/)
-- [Macros in docm &amp; Linux memory dump| Hack The Boo  Challanges](https://technicalnavigator.in/macros-in-docm-linux-memory-dump-hack-the-boo-challanges/)
-- [Android Apps debugging |  Frida, JADX, Genymotion](https://technicalnavigator.in/android-apps-debugging-frida-jadx-genymotion/)
-- [MouseServer | wifimouse – Windows/ Linux](https://technicalnavigator.in/mouseserver-wifimouse-windows-linux/)
-- [FFUF fuzzer | web-application penetration-testing](https://technicalnavigator.in/ffuf-fuzzer-web-application-penetration-testing/)
 - [How to open a Windows 11 Command Prompt as Administrator](https://www.bleepingcomputer.com/tutorials/how-to-open-a-windows-11-command-prompt-as-administrator/)
-- [Classes-Objects &amp; Deserialization bug](https://technicalnavigator.in/classes-objects-deserialization-bug/)
-- [Loki Tool | Multhreading Over Sockets in C](https://technicalnavigator.in/loki-tool-multhreading-over-sockets-in-c/)
-- [Egghunter | NASM | C prototype](https://technicalnavigator.in/egghunter-nasm-c-prototype/)
-- [TELNET &amp; FTP Analysis](https://technicalnavigator.in/telnet-ftp-analysis/)
 - [How to make the Start menu full screen in Windows 10](https://www.bleepingcomputer.com/tutorials/how-to-make-the-start-menu-full-screen-in-windows-10/)
 - [How to install the Microsoft Visual C++ 2015 Runtime](https://www.bleepingcomputer.com/tutorials/how-to-install-the-microsoft-visual-c-2015-runtime/)
 - [How to open an elevated PowerShell Admin prompt in Windows 10](https://www.bleepingcomputer.com/tutorials/how-to-open-an-elevated-powershell-admin-prompt-in-windows-10/)
