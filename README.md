@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection](https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty_writeup-5)
 - [The Easiest OPEN REDIRECT you can find.](https://osintteam.blog/the-easiest-open-redirect-you-can-find-1cacb6b2f158?source=rss------bug_bounty_writeup-5)
 - [The sales calls were sitting in an open database](https://osintteam.blog/the-sales-calls-were-sitting-in-an-open-database-c1d76cce8b24?source=rss------bug_bounty_writeup-5)
 - [How I found a key to every tenant](https://osintteam.blog/how-i-found-a-key-to-every-tenant-259e9649b2cc?source=rss------bug_bounty_writeup-5)
@@ -973,7 +974,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication…](https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7?source=rss------bug_bounty_writeup-5)
 - [The Delete Button Was Gone. The API Still Deleted the Resource.](https://medium.com/@psaibtech/the-delete-button-was-gone-the-api-still-deleted-the-resource-d92433421331?source=rss------bug_bounty_writeup-5)
 - [Xalgorix: the AI pentester that has to prove a bug before it reports it](https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5)
-- [How Five US Treasury Subdomains Were Taken Over for Three Dollars Each](https://medium.com/@l4zz3rj0d/how-five-us-treasury-subdomains-were-taken-over-for-three-dollars-each-c2b977db1638?source=rss------bug_bounty_writeup-5)
 - [I Found a Full ChromeOS VM Escape In Google and Got $5,000.](https://infosecwriteups.com/i-found-a-full-chromeos-vm-escape-in-google-and-got-5-000-0527ec7104b1?source=rss----7b722bfd1b8d---4)
 - [1.5 Million Government-Issued IDs, Exposed in Public Files](https://infosecwriteups.com/how-i-found-millions-of-shareholder-records-exposed-on-corporate-websites-7022e461dbd8?source=rss----7b722bfd1b8d---4)
 - [OAuth Redirect URI Manipulation via X-Forwarded-Host Injection](https://infosecwriteups.com/oauth-redirect-uri-manipulation-via-x-forwarded-host-injection-8900a5cc1522?source=rss----7b722bfd1b8d---4)
