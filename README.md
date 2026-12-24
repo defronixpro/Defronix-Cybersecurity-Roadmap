@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P3 Sensitive Information Exposed Through Android Application Logs &lpar;Logcat&rpar;](https://medium.com/@akashmotkar001/p3-sensitive-information-exposed-through-android-application-logs-logcat-d835c7a8eb3a?source=rss------bug_bounty_writeup-5)
 - [Bypassing the AWS WAF — Popover API XSS ,](https://medium.com/@cybersecplayground/bypassing-the-aws-waf-popover-api-xss-2c88e8e7a160?source=rss------bug_bounty_writeup-5)
 - [Red Team Polymorphic Engine in Python](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4)
 - [Blind OS Command Injection with Time Delays](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [The tenant list behind the demo login](https://osintteam.blog/the-tenant-list-behind-the-demo-login-42960f67a5d8?source=rss------bug_bounty_writeup-5)
 - [The Page IIS compiles for you](https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5)
 - [How I Discovered an Unauthenticated Router Administration Vulnerability via SSH Authentication…](https://mr4bugs.medium.com/how-i-discovered-an-unauthenticated-router-administration-vulnerability-via-ssh-authentication-3d6c666d28a7?source=rss------bug_bounty_writeup-5)
-- [The Delete Button Was Gone. The API Still Deleted the Resource.](https://medium.com/@psaibtech/the-delete-button-was-gone-the-api-still-deleted-the-resource-d92433421331?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
