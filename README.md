@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [From a Hardcoded API Key to Production Employee Data](https://erfix.medium.com/from-a-hardcoded-api-key-to-production-employee-data-0bdfbacb4f1b?source=rss------bug_bounty_writeup-5)
 - [How I Was Able to Get Back Into a Workspace Even After Being Removed](https://medium.com/@0xbeso/how-i-was-able-to-get-back-into-a-workspace-even-after-being-removed-aeeb4a20941c?source=rss------bug_bounty_writeup-5)
 - [P3 Sensitive Information Exposed Through Android Application Logs &lpar;Logcat&rpar;](https://medium.com/@akashmotkar001/p3-sensitive-information-exposed-through-android-application-logs-logcat-d835c7a8eb3a?source=rss------bug_bounty_writeup-5)
 - [Bypassing the AWS WAF — Popover API XSS ,](https://medium.com/@cybersecplayground/bypassing-the-aws-waf-popover-api-xss-2c88e8e7a160?source=rss------bug_bounty_writeup-5)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [How I found a key to every tenant](https://osintteam.blog/how-i-found-a-key-to-every-tenant-259e9649b2cc?source=rss------bug_bounty_writeup-5)
 - [The key was public. The rows were not.](https://osintteam.blog/the-key-was-public-the-rows-were-not-f4001fb63935?source=rss------bug_bounty_writeup-5)
 - [The tenant list behind the demo login](https://osintteam.blog/the-tenant-list-behind-the-demo-login-42960f67a5d8?source=rss------bug_bounty_writeup-5)
-- [The Page IIS compiles for you](https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
