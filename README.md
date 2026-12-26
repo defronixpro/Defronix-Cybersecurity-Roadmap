@@ -964,6 +964,8 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [P2 Broken Object Level Authorization &lpar;BOLA&rpar; Through API Parameter Manipulation](https://medium.com/@akashmotkar001/p2-broken-object-level-authorization-bola-through-api-parameter-manipulation-ca2e2e168133?source=rss------bug_bounty_writeup-5)
+- [Bug Bounty Tips: What 4 Researchers Learned in Their First 6 Months | By Samadhan Shimple](https://samadhanshimple.medium.com/bug-bounty-tips-what-4-researchers-learned-in-their-first-6-months-by-samadhan-shimple-05b21ecb6c0e?source=rss------bug_bounty_writeup-5)
 - [From a Hardcoded API Key to Production Employee Data](https://erfix.medium.com/from-a-hardcoded-api-key-to-production-employee-data-0bdfbacb4f1b?source=rss------bug_bounty_writeup-5)
 - [How I Was Able to Get Back Into a Workspace Even After Being Removed](https://medium.com/@0xbeso/how-i-was-able-to-get-back-into-a-workspace-even-after-being-removed-aeeb4a20941c?source=rss------bug_bounty_writeup-5)
 - [P3 Sensitive Information Exposed Through Android Application Logs &lpar;Logcat&rpar;](https://medium.com/@akashmotkar001/p3-sensitive-information-exposed-through-android-application-logs-logcat-d835c7a8eb3a?source=rss------bug_bounty_writeup-5)
@@ -982,8 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [The Easiest OPEN REDIRECT you can find.](https://osintteam.blog/the-easiest-open-redirect-you-can-find-1cacb6b2f158?source=rss------bug_bounty_writeup-5)
 - [The sales calls were sitting in an open database](https://osintteam.blog/the-sales-calls-were-sitting-in-an-open-database-c1d76cce8b24?source=rss------bug_bounty_writeup-5)
 - [How I found a key to every tenant](https://osintteam.blog/how-i-found-a-key-to-every-tenant-259e9649b2cc?source=rss------bug_bounty_writeup-5)
-- [The key was public. The rows were not.](https://osintteam.blog/the-key-was-public-the-rows-were-not-f4001fb63935?source=rss------bug_bounty_writeup-5)
-- [The tenant list behind the demo login](https://osintteam.blog/the-tenant-list-behind-the-demo-login-42960f67a5d8?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
