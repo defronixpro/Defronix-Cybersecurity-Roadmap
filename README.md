@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [When Authentication Loses the Race: Admin Panel](https://scriptjacker.medium.com/when-authentication-loses-the-race-admin-panel-5d4cc441d0fe?source=rss------bug_bounty_writeup-5)
 - [P2 Broken Object Level Authorization &lpar;BOLA&rpar; Through API Parameter Manipulation](https://medium.com/@akashmotkar001/p2-broken-object-level-authorization-bola-through-api-parameter-manipulation-ca2e2e168133?source=rss------bug_bounty_writeup-5)
 - [Bug Bounty Tips: What 4 Researchers Learned in Their First 6 Months | By Samadhan Shimple](https://samadhanshimple.medium.com/bug-bounty-tips-what-4-researchers-learned-in-their-first-6-months-by-samadhan-shimple-05b21ecb6c0e?source=rss------bug_bounty_writeup-5)
 - [From a Hardcoded API Key to Production Employee Data](https://erfix.medium.com/from-a-hardcoded-api-key-to-production-employee-data-0bdfbacb4f1b?source=rss------bug_bounty_writeup-5)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection](https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty_writeup-5)
 - [The Easiest OPEN REDIRECT you can find.](https://osintteam.blog/the-easiest-open-redirect-you-can-find-1cacb6b2f158?source=rss------bug_bounty_writeup-5)
 - [The sales calls were sitting in an open database](https://osintteam.blog/the-sales-calls-were-sitting-in-an-open-database-c1d76cce8b24?source=rss------bug_bounty_writeup-5)
-- [How I found a key to every tenant](https://osintteam.blog/how-i-found-a-key-to-every-tenant-259e9649b2cc?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
