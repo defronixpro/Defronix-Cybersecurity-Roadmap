@@ -1,6 +1,7 @@
 # Writeups 🖊️🛡️
 Welcome to our curated repository of top-notch cybersecurity write-ups! Dive into a comprehensive collection of insightful articles, guides, and analyses covering a wide spectrum of cybersecurity topics from various sources every minute. Whether you're a seasoned cybersecurity professional, an aspiring enthusiast, or simply intrigued by the world of digital security, our repository is your one-stop destination. Explore detailed write-ups on the latest vulnerabilities, exploits, threat intelligence, defensive strategies, and more, all meticulously compiled to provide you with valuable insights and actionable knowledge. Stay informed, stay secure!
 <!-- WRITEUPS:START -->
+- [Bypassing a Paid DM Restriction and Spoofing Messages Through a Trusted UI Component](https://medium.com/@redhunter01/bypassing-a-paid-dm-restriction-and-spoofing-messages-through-a-trusted-ui-component-5fef8ed06ae8?source=rss------bug_bounty_writeup-5)
 - [When Authentication Loses the Race: Admin Panel](https://scriptjacker.medium.com/when-authentication-loses-the-race-admin-panel-5d4cc441d0fe?source=rss------bug_bounty_writeup-5)
 - [P2 Broken Object Level Authorization &lpar;BOLA&rpar; Through API Parameter Manipulation](https://medium.com/@akashmotkar001/p2-broken-object-level-authorization-bola-through-api-parameter-manipulation-ca2e2e168133?source=rss------bug_bounty_writeup-5)
 - [Bug Bounty Tips: What 4 Researchers Learned in Their First 6 Months | By Samadhan Shimple](https://meetcyber.net/bug-bounty-tips-what-4-researchers-learned-in-their-first-6-months-by-samadhan-shimple-05b21ecb6c0e?source=rss------bug_bounty_writeup-5)
@@ -20,7 +21,6 @@ Welcome to our curated repository of top-notch cybersecurity write-ups! Dive int
 - [HAR-CTF-01 | The HARvested Secret](https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4)
 - [P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection](https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty_writeup-5)
 - [The Easiest OPEN REDIRECT you can find.](https://osintteam.blog/the-easiest-open-redirect-you-can-find-1cacb6b2f158?source=rss------bug_bounty_writeup-5)
-- [The sales calls were sitting in an open database](https://osintteam.blog/the-sales-calls-were-sitting-in-an-open-database-c1d76cce8b24?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
