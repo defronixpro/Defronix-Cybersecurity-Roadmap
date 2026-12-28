@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [Building a Recon Workflow That Actually Finds Something](https://medium.com/@Realrio/building-a-recon-workflow-that-actually-finds-something-c556dd0fdc0b?source=rss------bug_bounty_writeup-5)
 - [How Any App on Your Phone Could Hijack Your Encrypted Messenger’s Voice Calls](https://0x0meowsec.medium.com/how-any-app-on-your-phone-could-hijack-your-encrypted-messengers-voice-calls-beab6e21f342?source=rss------bug_bounty_writeup-5)
 - [Bypassing a Paid DM Restriction and Spoofing Messages Through a Trusted UI Component](https://medium.com/@redhunter01/bypassing-a-paid-dm-restriction-and-spoofing-messages-through-a-trusted-ui-component-5fef8ed06ae8?source=rss------bug_bounty_writeup-5)
 - [When Authentication Loses the Race: Admin Panel](https://scriptjacker.medium.com/when-authentication-loses-the-race-admin-panel-5d4cc441d0fe?source=rss------bug_bounty_writeup-5)
@@ -983,7 +984,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [Attacking AI &amp; LLM Infrastructure: How I Stole 30-Day MCP OAuth Tokens and Pivoted to the Core…](https://infosecwriteups.com/attacking-ai-llm-infrastructure-how-i-stole-30-day-mcp-oauth-tokens-and-pivoted-to-the-core-d16819230238?source=rss----7b722bfd1b8d---4)
 - [How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program](https://infosecwriteups.com/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss----7b722bfd1b8d---4)
 - [HAR-CTF-01 | The HARvested Secret](https://infosecwriteups.com/har-ctf-01-the-harvested-secret-87099d805e1b?source=rss----7b722bfd1b8d---4)
-- [P3 Sensitive Application Data Stored in Android External Storage Without Adequate Protection](https://medium.com/@akashmotkar001/p3-sensitive-application-data-stored-in-android-external-storage-without-adequate-protection-63756ad9085a?source=rss------bug_bounty_writeup-5)
 - [How to access the Dark Web using the Tor Browser](https://www.bleepingcomputer.com/tutorials/how-to-access-the-dark-web-using-the-tor-browser/)
 - [How to enable Kernel-mode Hardware-enforced Stack Protection in Windows 11](https://www.bleepingcomputer.com/tutorials/how-to-enable-kernel-mode-hardware-enforced-stack-protection-in-windows-11/)
 - [How to use the Windows Registry Editor](https://www.bleepingcomputer.com/tutorials/how-to-use-the-windows-registry-editor/)
