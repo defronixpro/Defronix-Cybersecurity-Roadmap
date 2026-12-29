@@ -964,7 +964,8 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
-- [Bug Bounty Hunting: A Beginner’s Journey, Lessons, and Things I Wish I Knew Earlier | By Samadhan…](https://samadhanshimple.medium.com/bug-bounty-hunting-a-beginners-journey-lessons-and-things-i-wish-i-knew-earlier-by-samadhan-230fcbe81c16?source=rss------bug_bounty_writeup-5)
+- [Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata](https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5)
+- [Bug Bounty Hunting: A Beginner’s Journey, Lessons, and Things I Wish I Knew Earlier | By Samadhan…](https://medium.com/bug-bounty-hunting-explained/bug-bounty-hunting-a-beginners-journey-lessons-and-things-i-wish-i-knew-earlier-by-samadhan-230fcbe81c16?source=rss------bug_bounty_writeup-5)
 - [How I Found a Bug in Gmail for Android With an App That Had Zero Permissions](https://medium.com/@warneraman.rbj/how-i-found-a-bug-in-gmail-for-android-with-an-app-that-had-zero-permissions-3627f37b2402?source=rss------bug_bounty_writeup-5)
 - [Bypassing an Authentication Step-Up: How a Cancelled Login Was Resumed Without Verification](https://medium.com/@redhunter01/bypassing-an-authentication-step-up-how-a-cancelled-login-was-resumed-without-verification-a96140144b8f?source=rss------bug_bounty_writeup-5)
 - [Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap](https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5)
@@ -973,7 +974,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [4 Broken Auth Bugs I Found on One Target Using Nothing Fancy &lpar;Just Burp Intruder&rpar;](https://medium.com/@midoo3abed/4-broken-auth-bugs-i-found-on-one-target-using-nothing-fancy-just-burp-intruder-9affa07fca4e?source=rss------bug_bounty_writeup-5)
 - [Building a Recon Workflow That Actually Finds Something](https://medium.com/@Realrio/building-a-recon-workflow-that-actually-finds-something-c556dd0fdc0b?source=rss------bug_bounty_writeup-5)
 - [How Any App on Your Phone Could Hijack Your Encrypted Messenger’s Voice Calls](https://0x0meowsec.medium.com/how-any-app-on-your-phone-could-hijack-your-encrypted-messengers-voice-calls-beab6e21f342?source=rss------bug_bounty_writeup-5)
-- [Bypassing a Paid DM Restriction and Spoofing Messages Through a Trusted UI Component](https://medium.com/@redhunter01/bypassing-a-paid-dm-restriction-and-spoofing-messages-through-a-trusted-ui-component-5fef8ed06ae8?source=rss------bug_bounty_writeup-5)
 - [Red Team Polymorphic Engine in Python](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4)
 - [Blind OS Command Injection with Time Delays](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4)
 - [Investigating the APK Supply Chain Behind Fake e-Challan Portals](https://infosecwriteups.com/investigating-the-apk-supply-chain-behind-fake-e-challan-portals-ab7def41e8dd?source=rss----7b722bfd1b8d---4)
