@@ -964,6 +964,9 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [Bug Bounty Hunting: A Beginner’s Journey, Lessons, and Things I Wish I Knew Earlier | By Samadhan…](https://samadhanshimple.medium.com/bug-bounty-hunting-a-beginners-journey-lessons-and-things-i-wish-i-knew-earlier-by-samadhan-230fcbe81c16?source=rss------bug_bounty_writeup-5)
+- [How I Found a Bug in Gmail for Android With an App That Had Zero Permissions](https://medium.com/@warneraman.rbj/how-i-found-a-bug-in-gmail-for-android-with-an-app-that-had-zero-permissions-3627f37b2402?source=rss------bug_bounty_writeup-5)
+- [Bypassing an Authentication Step-Up: How a Cancelled Login Was Resumed Without Verification](https://medium.com/@redhunter01/bypassing-an-authentication-step-up-how-a-cancelled-login-was-resumed-without-verification-a96140144b8f?source=rss------bug_bounty_writeup-5)
 - [Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap](https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5)
 - [Testing Auth State Transitions: 2 Real-World Session &amp; OTP Lifecycle Flaws](https://medium.com/@midoo3abed/testing-auth-state-transitions-2-real-world-session-otp-lifecycle-flaws-69387519fe9a?source=rss------bug_bounty_writeup-5)
 - [Triggering an Event-Driven DOM XSS: jQuery $&lpar;&rpar;, hashchange, and an iframe](https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty_writeup-5)
@@ -971,9 +974,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [Building a Recon Workflow That Actually Finds Something](https://medium.com/@Realrio/building-a-recon-workflow-that-actually-finds-something-c556dd0fdc0b?source=rss------bug_bounty_writeup-5)
 - [How Any App on Your Phone Could Hijack Your Encrypted Messenger’s Voice Calls](https://0x0meowsec.medium.com/how-any-app-on-your-phone-could-hijack-your-encrypted-messengers-voice-calls-beab6e21f342?source=rss------bug_bounty_writeup-5)
 - [Bypassing a Paid DM Restriction and Spoofing Messages Through a Trusted UI Component](https://medium.com/@redhunter01/bypassing-a-paid-dm-restriction-and-spoofing-messages-through-a-trusted-ui-component-5fef8ed06ae8?source=rss------bug_bounty_writeup-5)
-- [When Authentication Loses the Race: Admin Panel](https://scriptjacker.medium.com/when-authentication-loses-the-race-admin-panel-5d4cc441d0fe?source=rss------bug_bounty_writeup-5)
-- [P2 Broken Object Level Authorization &lpar;BOLA&rpar; Through API Parameter Manipulation](https://medium.com/@akashmotkar001/p2-broken-object-level-authorization-bola-through-api-parameter-manipulation-ca2e2e168133?source=rss------bug_bounty_writeup-5)
-- [Bug Bounty Tips: What 4 Researchers Learned in Their First 6 Months | By Samadhan Shimple](https://meetcyber.net/bug-bounty-tips-what-4-researchers-learned-in-their-first-6-months-by-samadhan-shimple-05b21ecb6c0e?source=rss------bug_bounty_writeup-5)
 - [Red Team Polymorphic Engine in Python](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4)
 - [Blind OS Command Injection with Time Delays](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4)
 - [Investigating the APK Supply Chain Behind Fake e-Challan Portals](https://infosecwriteups.com/investigating-the-apk-supply-chain-behind-fake-e-challan-portals-ab7def41e8dd?source=rss----7b722bfd1b8d---4)
