@@ -964,6 +964,7 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 
 ### Writeups 📙💯
 <!-- WRITEUPS:START -->
+- [One Click to Full Account Takeover: Exploiting a JavaScript Link Injection in a Collaborative…](https://medium.com/@redhunter01/one-click-to-full-account-takeover-exploiting-a-javascript-link-injection-in-a-collaborative-b7931584b98d?source=rss------bug_bounty_writeup-5)
 - [How a Simple Privacy Access Request Led to My Account Becoming Unavailable](https://redhound.medium.com/how-a-simple-privacy-access-request-led-to-my-account-becoming-unavailable-867e5cf5cb09?source=rss------bug_bounty_writeup-5)
 - [Restricted Member Exposes All Customer PII](https://medium.com/@hs942422/restricted-member-exposes-all-customer-pii-b70dbc7b317e?source=rss------bug_bounty_writeup-5)
 - [Smali By bithowl: Chapter 19 Conditions and Branching](https://medium.com/@bithowl/smali-by-bithowl-chapter-19-conditions-and-branching-de54927d0380?source=rss------bug_bounty_writeup-5)
@@ -972,7 +973,6 @@ Blogs provide valuable insights, tutorials, and updates on cybersecurity trends,
 - [One-Click Account Takeover Through an OAuth Callback Validation Bypass](https://medium.com/@redhunter01/one-click-account-takeover-through-an-oauth-callback-validation-bypass-86259f848cf3?source=rss------bug_bounty_writeup-5)
 - [Broken Access Control: Admin Report Accessible After Role Change](https://medium.com/@hawkeye69669/broken-access-control-admin-report-accessible-after-role-change-4d1ac9628e6d?source=rss------bug_bounty_writeup-5)
 - [Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata](https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5)
-- [Bug Bounty Hunting: A Beginner’s Journey, Lessons, and Things I Wish I Knew Earlier | By Samadhan…](https://medium.com/bug-bounty-hunting-explained/bug-bounty-hunting-a-beginners-journey-lessons-and-things-i-wish-i-knew-earlier-by-samadhan-230fcbe81c16?source=rss------bug_bounty_writeup-5)
 - [Red Team Polymorphic Engine in Python](https://infosecwriteups.com/red-team-polymorphic-engine-in-python-167878a0f1cc?source=rss----7b722bfd1b8d---4)
 - [Blind OS Command Injection with Time Delays](https://infosecwriteups.com/blind-os-command-injection-with-time-delays-35c0775044a0?source=rss----7b722bfd1b8d---4)
 - [Investigating the APK Supply Chain Behind Fake e-Challan Portals](https://infosecwriteups.com/investigating-the-apk-supply-chain-behind-fake-e-challan-portals-ab7def41e8dd?source=rss----7b722bfd1b8d---4)
